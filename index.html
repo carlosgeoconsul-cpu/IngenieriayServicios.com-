@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingeniería Consultiva | Soluciones Integrales</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="imagenes/LOGO SIN FONDO.png" alt="Logo Ingeniería Consultiva" class="logo-img">
+                <div>
+                    <h1>Ingeniería<span> & Servicios</span></h1>
+                    <p>Ingeniería confiable, proyectos sostenibles</p>
+                </div>
+            </div>
+            <nav class="menu">
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li class="has-submenu">
+                        <a href="#quienes-somos">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#mision">Misión</a></li>
+                            <li><a href="#vision">Visión</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#funcionamiento">Servicios</a></li>
+                    <li><a href="#clientes">Nuestros Clientes</a></li>
+                    <li><a href="#contacto" class="contact-btn">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Expertos en Soluciones de Ingeniería</h2>
+                <p>Innovación, eficiencia y sostenibilidad para tus proyectos</p>
+                <a href="#contacto" class="btn">Contáctanos</a>
+            </div>
+        </section>
+
+        <section id="mision" class="section">
+            <div class="container">
+                <h2>Misión</h2>
+                <div class="content-grid">
+                    <div class="text-content">
+                        <p>Somos una empresa Ecuatoriana creada en el año 2020 con la finalidad de brindar servicios
+                            complementarios en el campo de la Ingeniería Civil y Petrolera, bajo normas y estándares
+                            nacionales e internacionales que nos permiten brindar a nuestros clientes trabajos de
+                            calidad con la seguridad de obtener resultados confiables.</p>
+                    </div>
+                    <div class="image-content">
+                        <img src="imagenes/mision.png" alt="Nuestra misión">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vision" class="section dark-bg">
+            <div class="container">
+                <h2>Visión</h2>
+                <div class="content-grid">
+                    <div class="image-content">
+                        <img src="imagenes/vision.png" alt="Nuestra visión">
+                    </div>
+                    <div class="text-content">
+                        <p>Ser una empresa líder en el campo geotécnico prestando servicios complementarios de
+                            Ingeniería Civil y Petrolera en el Ecuador antes del 2024 reconocida por su liderazgo en
+                            calidad, innovación y propuesta de valor compartido de proyectos, de líneas de conducción
+                            petrolera, líneas sanitarias hidráulicas, viales y construcciones civiles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="funcionamiento" class="section dark-bg">
+            <div class="container">
+                <h2>Servicios</h2>
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Estudios Geológicos - Geotécnicos.</h3>
+                        <p>Somos lideres en las betapas de investigación, que estudia las interacciones de todo tipo de
+                            construcciones y
+                            terreno</p>
+                        <button class="btn activities-btn" data-modal="modal1">Actividades</button>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Levantamiento e investigación de riesgos naturales</h3>
+                        <p>Objetivo primordial ha sido el de identificar los riesgos naturales y prevenir los posibles
+                            impactos negativos que
+                            ocasionará a los Proyectos en sus diferentes etapas de investigación y construcción
+                        </p>
+                        <button class="btn activities-btn" data-modal="modal2">Actividades</button>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Topografía (LIDAR)</h3>
+                        <p>Tratamiento y mantenimiento de datos cartográficos y geoespaciales en 3D, nivelaciones de
+                            terrenos y mediciones topográficas,
+                            topografía de alta precisión en ductos</p>
+                        <button class="btn activities-btn" data-modal="modal3">Actividades</button>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Estudio de suelos hormigones y asfalto.</h3>
+                        <p>Veracidad en todo tipo de estudios dentro y fuera de campo con equipos y profesionales
+                            calificados.
+                        </p>
+                        <button class="btn activities-btn" data-modal="modal4">Actividades</button>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <h3>Mantenimiento y Construcción Civil</h3>
+                        <p>GC geoconsultoria se ha expandido al campo de la construcción, teniendo a su vez excelentes
+                            obras a nivel nacional, aceptando
+                            proyectos desafiantes para la voluntad y creatividad
+                        </p>
+                        <button class="btn activities-btn" data-modal="modal5">Actividades</button>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">6</div>
+                        <h3>Ensayos de materiales en el Laboratorio</h3>
+                        <p>GC Geoconsultoría cuenta con un laboratorio especializado, equipado para realizar ensayos de
+                            materiales de
+                            construcción bajo normativas nacionales e internacionales. Realizamos pruebas de calidad en
+                            suelos, concretos,
+                            asfaltos y agregados, garantizando resultados confiables que respaldan la seguridad y
+                            durabilidad de cada obra.
+                        </p>
+                        <button class="btn activities-btn" data-modal="modal6">Actividades</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Modales emergentes -->
+        <div id="modal1" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Estudios Geológicos Geotécnicos</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <ul>
+                            <li>Estudios de vías, ductos, viaductos, acueductos</li>
+                            <li>Estudios para viviendas</li>
+                            <li> Estudios para edificios</li>
+                            <li>Estudios de estabilidad de taludes </li>
+                            <li>Estudios para túneles </li>
+                            <li>Geología - geotécnia Ambiental</li>
+                            <li>Estudios y diseños para mejora de terreno </li>
+                            <li>Análisis numérico de elementos finitos aplicados a la geotécnia</li>
+
+                        </ul>
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/20231026_114615.jpg" alt="Estudio de terreno">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal2" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Levantamiento e investigación
+                    de riesgos naturales</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <ul>
+                            <li>Gestión de riesgos naturales</li>
+                            <li>Levantamiento de amenazas naturales</li>
+                            <li>Determinación y cuantificación del riesgo natural</li>
+                            <li>Elaboración de presupuesto detallado</li>
+                            <li>Vulnerabilidad e impacto ambiental del riesgo natural</li>
+                        </ul>
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/Riesgos.png" alt="Planos técnicos">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal3" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Topografía</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <ul>
+                            <li>Levantamiento topográfico LIDAR</li>
+                            <li>Levantamiento Fotogramétrico</li>
+                            <li>Topografía de alta precisión para ductos</li>
+                            <li>Nivelación de terrenos y mediciones topográficas</li>
+
+                        </ul>
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/Foto Aerea SC Pto Cero Cube.jpg" alt="Planos técnicos">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="modal4" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Estudios de suelos hormigones y asfalto</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <ul>
+                            <li>Ensayos de calicatas</li>
+                            <li>Ensayo SPT, CPT</li>
+                            <li>Ensayo rotación Y percusión(150m)</li>
+                            <li>Ensayos sísmicos</li>
+                            <li>Ensayos reflectividad eléctrica</li>
+                            <li>Ensayos DCP</li>
+                            <li>Diseño de Pavimentos </li>
+                            <li>Ensayos de carga</li>
+                            <li>Evaluación de Vías</li>
+                            <li>Estudios Geológicos y Geotécnicos</li>
+                            <li>Estabilidad de Taludes</li>
+                            <li>Ensayos Cross Hole</li>
+                            <li>Anclajes de muros</li>
+                            <li>Inyección de lechada de cemento</li>
+
+                        </ul>
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/LaboratorioSuelos.png" alt="Planos técnicos">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal5" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Mantenimiento y Construcción Civil</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <ul>
+
+                            <li>Asfaltados</li>
+                            <li>Adoquinados</li>
+                            <li>Muros de contención</li>
+                            <li>Estabilización de taludes</li>
+                            <li>Viviendas</li>
+                            <li>Túneles</li>
+                            <li>Fizcalización de obras </li>
+                            <li>Gerenciamiento de proyectos viales</li>
+
+                        </ul>
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/Construcciones.png" alt="Planos técnicos">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal6" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3>Actividades de Ensayos de materiales en el Laboratorio</h3>
+                <div class="modal-grid">
+                    <div class="modal-text">
+
+                        <ul>
+                            <li>Clasificación de suelos</li>
+                            <li>Granulometría</li>
+                            <li>Limites de Attenberg</li>
+                            <li>Limites de consistencia</li>
+                            <li>Triaxial</li>
+                            <li>Ensayo de los ángeles (abrasión)</li>
+                            <li>Permeabilidad</li>
+                            <li>Relación densidad humedad</li>
+                            <li>CBR</li>
+                            <li>Equivalente de arena</li>
+                            <li>Densidad de los suelos</li>
+
+                            <li>Estratigrafía</li>
+
+                            <li>Material orgánico</li>
+                            <li>Desgaste a los sulfatos</li>
+                            <li>Compresión de cilindros de hormigón</li>
+                            <li>Calibración de plantas de asfalto</li>
+                            <li>Ensayos Marshall</li>
+                            <li>Compresión de adoquines</li>
+                            <li>Toma de briquetas de asfalto</li>
+                            <li>Peladura</li>
+                            <li>Vacíos en asfaltos</li>
+                            <li>Estabilidad y Flujo</li>
+                            <li>Rise</li>
+
+                        </ul>
+
+                    </div>
+                    <div class="modal-images">
+                        <img src="imagenes/Estudio de suelos hormigones y asfalto..png" alt="Planos técnicos">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Fin modales servicios   -->
+
+
+        <section id="clientes" class="section">
+            <div class="container">
+                <h2>Nuestros Clientes</h2>
+                <div class="clients-carousel">
+                    <div class="client-slide">
+                        <img src="imagenes/PETROeCUADOR.png" alt="PETROECUADOR EP">
+                        <p>PETROECUADOR EP</p>
+                    </div>
+                    <div class="client-slide">
+                        <img src="imagenes/UNACEM.png" alt="UNACEM S.A.">
+                        <p>UNACEM S.A.</p>
+                    </div>
+                    <div class="client-slide">
+                        <img src="imagenes/OCP.png" alt="OCP S.A.">
+                        <p>OCP S.A.</p>
+                    </div>
+
+                    <div class="client-slide">
+                        <img src="imagenes/PANAVIAL.png" alt="PANAVIAL">
+                        <p>PANAVIAL</p>
+                    </div>
+                    <div class="client-slide">
+                        <img src="imagenes/IMCO.png" alt="SEMAICA">
+                        <p>IMCO S.A</p>
+                    </div>
+                    <div class="client-slide">
+                        <img src="imagenes/PARTICULARES.png" alt="CONTRATOS PARTICULARES">
+                        <p>CONTRATOS PARTICULARES</p>
+                    </div>
+
+                    <div class="client-slide">
+                        <img src="imagenes/cONSULTORIArIVERA.png" alt="CONSULTORIA RIVERA">
+                        <p>CONSULTORA RIVERA</p>
+                    </div>
+
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-dots"></div>
+                    <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2>Contacto</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Dirección</h3>
+                            <p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Francisco+Ballesteros+Oe2-408+y+Jipijapa+Quito+Ecuador"
+                                    target="_blank" class="map-link">
+                                    Francisco Ballesteros Oe2-408 y Jipijapa<br>Quito - Ecuador
+                                </a>
+                            </p>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class="fas fa-phone-alt"></i>
+                            <h3>Teléfonos</h3>
+                            <p>Fijo: 02 0658745<br>
+                                Móvil: <br>
+                                Movistar (0997055400)<br>
+                                Porta (0994984611)</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class="fas fa-user-tie"></i>
+                            <h3>Gerente General</h3>
+                            <p>Carlos Mendoza R.<br>Ing. MSc. Geólogo - Geotécnico</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Correo Electrónico</h3>
+                            <p>
+                                <a href="mailto:carlos.geoconsul@gmail.com" class="email-link">
+                                    carlos.geoconsul@gmail.com
+                                </a>
+                            </p>
+                        </div>
+
+
+
+
+                    </div>
+
+                    <div class="contact-form">
+                        <!-- Reemplaza tu formulario actual con este código -->
+                         
+                        <form id="contact-form" action="https://formsubmit.co/carlos.geoconsul@gmail.com" method="POST">
+                            <!-- Campos ocultos importantes -->
+                            <input type="hidden" name="_subject" value="Nuevo mensaje desde el sitio web">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_next" value="https://tudominio.com/gracias.html">
+
+                            <!-- Campos del formulario -->
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Nombre completo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Teléfono (opcional)">
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Cuéntanos sobre tu proyecto"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Columna 1: Información de la empresa -->
+                <div class="footer-section">
+                    <h3>Ingeniería Consultiva</h3>
+                    <p>Consultoría y servicios especializados en Ingeniería Civil y Petrolera con estándares de calidad
+                        internacional.</p>
+                    <div class="footer-logo">
+                        <img src="imagenes/LOGO SIN FONDO.png" alt="Logo Ingeniería Consultiva"
+                            style="max-height: 80px; margin-top: 15px;">
+                    </div>
+                </div>
+
+                <!-- Columna 2: Datos de contacto -->
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Francisco Ballesteros Oe2-408 y Jipijapa, Quito - Ecuador
+                    </p>
+                    <p><i class="fas fa-phone-alt"></i> Teléfono: 02 0658745</p>
+                    <p><i class="fas fa-mobile-alt"></i> Móvil:
+                        <br>• Movistar: 0997055400
+                        <br>• Porta: 0994984611
+                    </p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:carlos.geoconsul@gmail.com"
+                            style="color: #fff;">carlos.geoconsul@gmail.com</a></p>
+                </div>
+
+                <!-- Columna 3: Representante legal y redes -->
+                <div class="footer-section">
+                    <h3>Representante Legal</h3>
+                    <p><strong>Carlos Mendoza R.</strong></p>
+                    <p>Ing. MSc. Geólogo - Geotécnico</p>
+
+                    <div class="social-networks" style="margin-top: 20px;">
+                        <h3>Redes Sociales</h3>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/profile.php?id=61576756456276" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://wa.me/593997055400" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.linkedin.com/feed/" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:carlos.geoconsul@gmail.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 4: Mapa -->
+                <div class="footer-section">
+                    <h3>Ubicación</h3>
+                    <div class="footer-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.795959477267!2d-78.500988!3d-0.22059999999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTMnMTQuMiJTIDc4wrAzMCcwMy42Ilc!5e0!3m2!1sen!2sec!4v1620000000000!5m2!1sen!2sec"
+                            width="100%" height="200" style="border:0; border-radius: 5px;" allowfullscreen=""
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="legal-links">
+                    <a href="#">Política de Privacidad</a> |
+                    <a href="#">Términos de Servicio</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
